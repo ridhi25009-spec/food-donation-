@@ -342,3 +342,5 @@ Food_Donation_Waste_Management_Capstone/
 - [ ] Verify donor/NGO/volunteer/admin workflows
 - [ ] Demonstrate database records
 - [ ] Demonstrate frontend + backend running together
+#   f o o d - d o n a t i o n -  
+ 
